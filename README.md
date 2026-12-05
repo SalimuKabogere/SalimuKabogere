@@ -38,10 +38,6 @@
   <img src="https://skillicons.dev/icons?i=git,github,docker,linux,bash,postman,vscode&theme=dark" alt="git,github,docker,linux,bash,postman,vscode">
 </p>
  
-<p align="center">
-  <img src="assets/tdd.svg" alt="Test driven development"> <img src="assets/tag-pest.svg" alt="Pest"> <img src="assets/tag-phpunit.svg" alt="PHPUnit">
-</p>
- 
 <a href="mailto:salimuloma@gmail.com"><img src="assets/footer.svg" width="100%" alt="Say hello"></a>
  
 <p align="center"><a href="mailto:salimuloma@gmail.com"><b>salimuloma@gmail.com</b></a></p>
