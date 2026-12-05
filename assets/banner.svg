@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="320" viewBox="0 0 850 320">
+  <rect width="850" height="320" rx="12" fill="#141416"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="40" y="70" fill="#FF7849" font-size="13" letter-spacing="2">BUILT WITH INTENT.</text>
+    <text x="36" y="160" fill="#F4F1E8" font-size="86" font-weight="800">Salimu<tspan fill="#FF7849">.</tspan></text>
+    <text x="40" y="210" fill="#F4F1E8" font-size="26" font-weight="700">I build the web.</text>
+    <text x="40" y="245" fill="#9A9A9A" font-size="15">Backend systems. Web apps. Thoughtful details.</text>
+  </g>
+  <rect x="620" y="55" width="160" height="125" rx="14" fill="#B4A0E5"/>
+  <rect x="590" y="85" width="160" height="125" rx="14" fill="#FF7849"/>
+  <text x="615" y="165" fill="#141416" font-family="monospace" font-size="42" font-weight="700">&lt;/&gt;</text>
+</svg>

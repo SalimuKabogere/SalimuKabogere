@@ -1,95 +1,52 @@
-# Hi there, I'm Salimu Kabogere
+<img src="assets/banner.svg" width="100%" alt="Salimu, full-stack developer">
+ 
+<p align="center"><img src="assets/available.svg" alt="Available for freelance projects and remote work"></p>
+ 
+<p align="center">
+  <a href="mailto:salimuloma@gmail.com"><img src="assets/email.svg" alt="Email me"></a>
+  <a href="https://x.com/SalimuLoma"><img src="assets/x.svg" alt="X"></a>
+  <a href="https://github.com/SalimuKabogere?tab=repositories"><img src="assets/code.svg" alt="My code"></a>
+</p>
+ 
+<p align="center"><img src="assets/committers.svg" alt="committers.top / Uganda"></p>
+ 
+<p align="center">
+  <a href="https://user-badge.committers.top/uganda/SalimuKabogere"><img src="https://user-badge.committers.top/uganda/SalimuKabogere.svg" alt="committers.top rank"></a>
+  <a href="https://user-badge.committers.top/uganda_private/SalimuKabogere"><img src="https://user-badge.committers.top/uganda_private/SalimuKabogere.svg" alt="committers.top rank"></a>
+</p>
+ 
+<p align="center">
+  <a href="https://committers.top/uganda">Public commits leaderboard ↗</a> &nbsp; / &nbsp; <a href="https://committers.top/uganda_private">All contributions leaderboard ↗</a>
+</p>
+ 
+<img src="assets/build.svg" width="100%" alt="What I build">
+ 
+<img src="assets/tools-title.svg" width="100%" alt="The tools behind the work">
+ 
+<p align="center">
+  <img src="assets/backend.svg" alt="label-backend"><br><br>
+  <img src="https://skillicons.dev/icons?i=nextjs,express,nodejs,mysql,postgres,redis,sqlite&theme=dark" alt="nextjs,express,nodejs,mysql,postgres,redis,sqlite">
+</p>
+ 
+<p align="center">
+  <img src="assets/frontend.svg" alt="label-frontend"><br><br>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css&theme=dark" alt="react,nextjs,ts,js,tailwind,html,css">
+</p>
+ 
+<p align="center">
+  <img src="assets/workflow.svg" alt="label-workflow"><br><br>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,bash,postman,vscode&theme=dark" alt="git,github,docker,linux,bash,postman,vscode">
+</p>
+ 
+<p align="center">
+  <img src="assets/tdd.svg" alt="Test driven development"> <img src="assets/tag-pest.svg" alt="Pest"> <img src="assets/tag-phpunit.svg" alt="PHPUnit">
+</p>
+ 
+<a href="mailto:salimuloma@gmail.com"><img src="assets/footer.svg" width="100%" alt="Say hello"></a>
+ 
+<p align="center"><a href="mailto:salimuloma@gmail.com"><b>salimuloma@gmail.com</b></a></p>
 
-## Full-Stack Developer
-
-I'm a passionate software developer from **Uganda** who enjoys building modern web applications, solving real-world problems, and continuously learning new technologies. I love creating clean, responsive user interfaces and developing scalable backend systems.
-
----
-
-## About Me
-
-- Based in Uganda
-- Computer Science Graduate
-- Full-Stack Web Developer
-- UI/UX & Website Designer
-- Always learning new technologies
-- Open to collaboration on interesting projects
-
----
-
-## Tech Stack
-
-### Frontend
-- HTML5
-- CSS3
-- JavaScript (ES6+)
-- TypeScript
-- React
-- Next.js
-- Tailwind CSS
-- Bootstrap
-
-### Backend
-- C
-- Node.js
-- Express.js
-- NestJS
-- REST APIs
-
-### Databases
-- PostgreSQL
-- MySQL
-- MongoDB
-- Prisma ORM
-
-### DevOps & Cloud
-- Docker
-- Git
-- GitHub
-- Oracle
-- Vercel
-- Render
-- Neon PostgreSQL
-- ETC
-
-### Tools
-- VS Code
-- Figma
-- Postman
-- Linux (Kali Linux & Ubuntu)
-
----
-
-## Currently Learning
-
-- Advanced Cybersecurity
-- Penetration Testing
-- Cloud Computing
-- Microservices Architecture
-- DevOps Best Practices
-
----
-
-## Featured Projects
-
-### Check pinned repo (Portifolio)
-
-
----
-
-
-## Connect With Me
-
-- Portfolio: https://porto-seven-flame.vercel.app/
-- LinkedIn: https://linkedin.com/in/salimukabogere
-- Email: salimuloma@gmail.com
-
----
-
-## Favorite Quote
-
-> "The beautiful thing about learning is that no one can take it away from you."
-
----
-
-Thanks for visiting my profile!
+ <strong>
+     <p align="center"><a href="https://porto-seven-flame.vercel.app/">Portfolio</a></p>
+ </strong>
+ 
